@@ -1,0 +1,72 @@
+/* Additional profile characters from the same variable fonts as the reference page. */
+@font-face {
+  font-family: "NodeSans";
+  src: url("./media/NotoSansSC-profile.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+300A-300B, U+4E45, U+4E66, U+4EBF, U+4ECB, U+4EEA, U+4EFB, U+5019, U+503A, U+507F, U+50A8, U+5148, U+5176, U+51B3, U+51CF, U+51DD, U+521D, U+5229, U+526F, U+52BF, U+52DF, U+5341, U+534A, U+534F, U+5386, U+539F, U+53CD, U+53F2, U+5411, U+5584, U+5733, U+575B, U+589E, U+58EB, U+590D, U+5916, U+5929, U+59C6, U+5B81, U+5B98, U+5B9D, U+5BA1, U+5BF9, U+5C14, U+5C45, U+5C4A, U+5C71, U+5CF0, U+5DDD, U+5E08, U+5E2D, U+5E93, U+5E9C, U+5EA7, U+5F3A, U+5F55, U+5FD8, U+6218, U+623F, U+6295, U+62AB, U+62C5, U+62DB, U+62EC, U+63A8, U+6539, U+653F, U+65CF, U+65E6, U+65E8-65E9, U+6620, U+66FE, U+6821, U+6848, U+68B0, U+699C, U+6BD3, U+6BD5, U+6C11, U+6C14, U+6C60, U+6C64, U+6CBF, U+6CE2, U+6CE8, U+6D1E, U+6D3E, U+6D4E, U+6D66, U+6DAF, U+6E05, U+6E56, U+6F14, U+6FC0, U+70DF, U+7248, U+738B, U+7537, U+7565, U+76D1, U+76D8, U+76EE, U+7701, U+7855, U+78B3, U+78F7, U+793E, U+79BB, U+79C1, U+79D8, U+79F0, U+7B80, U+7B97, U+7BA1, U+7EA2, U+7ECD, U+7F72, U+7FA4, U+805A, U+8096, U+80A1, U+81F3, U+82F1, U+8363, U+8463, U+878D, U+8868, U+8981, U+8A89, U+8BAE, U+8BB2, U+8BBA, U+8BC1, U+8BFA, U+8C08, U+8D1F, U+8D22-8D23, U+8D5B, U+8DCC, U+8DEF, U+8F9E, U+8FD4, U+900A, U+9102, U+9178, U+91C7, U+94A0, U+94C1, U+94F6, U+9502, U+963F, U+9645, U+9662, U+9732, U+9769, U+97F5, U+9879, U+98DE, U+9A6C, U+9A7B, U+9AD8;
+}
+
+@font-face {
+  font-family: "NodeSerif";
+  src: url("./media/NotoSerifSC-profile.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+300A-300B, U+4E45, U+4E66, U+4EBF, U+4ECB, U+4EEA, U+4EFB, U+5019, U+503A, U+507F, U+50A8, U+5148, U+5176, U+51B3, U+51CF, U+51DD, U+521D, U+5229, U+526F, U+52BF, U+52DF, U+5341, U+534A, U+534F, U+5386, U+539F, U+53CD, U+53F2, U+5411, U+5584, U+5733, U+575B, U+589E, U+58EB, U+590D, U+5916, U+5929, U+59C6, U+5B81, U+5B98, U+5B9D, U+5BA1, U+5BF9, U+5C14, U+5C45, U+5C4A, U+5C71, U+5CF0, U+5DDD, U+5E08, U+5E2D, U+5E93, U+5E9C, U+5EA7, U+5F3A, U+5F55, U+5FD8, U+6218, U+623F, U+6295, U+62AB, U+62C5, U+62DB, U+62EC, U+63A8, U+6539, U+653F, U+65CF, U+65E6, U+65E8-65E9, U+6620, U+66FE, U+6821, U+6848, U+68B0, U+699C, U+6BD3, U+6BD5, U+6C11, U+6C14, U+6C60, U+6C64, U+6CBF, U+6CE2, U+6CE8, U+6D1E, U+6D3E, U+6D4E, U+6D66, U+6DAF, U+6E05, U+6E56, U+6F14, U+6FC0, U+70DF, U+7248, U+738B, U+7537, U+7565, U+76D1, U+76D8, U+76EE, U+7701, U+7855, U+78B3, U+78F7, U+793E, U+79BB, U+79C1, U+79D8, U+79F0, U+7B80, U+7B97, U+7BA1, U+7EA2, U+7ECD, U+7F72, U+7FA4, U+805A, U+8096, U+80A1, U+81F3, U+82F1, U+8363, U+8463, U+878D, U+8868, U+8981, U+8A89, U+8BAE, U+8BB2, U+8BBA, U+8BC1, U+8BFA, U+8C08, U+8D1F, U+8D22-8D23, U+8D5B, U+8DCC, U+8DEF, U+8F9E, U+8FD4, U+900A, U+9102, U+9178, U+91C7, U+94A0, U+94C1, U+94F6, U+9502, U+963F, U+9645, U+9662, U+9732, U+9769, U+97F5, U+9879, U+98DE, U+9A6C, U+9A7B, U+9AD8;
+}
+
+/* Match the reference poster's edge-to-edge crop with the supplied portrait. */
+.hero-art > #hero-image {
+  object-fit: cover !important;
+}
+
+.hero .personal-title .profile-role {
+  font-size: clamp(1.75rem, 4.8vw, 3.75rem);
+  line-height: 1.25;
+  margin-top: 0.2em;
+  -webkit-text-stroke-width: 1.4px;
+}
+
+@media (max-width: 580px) {
+  .hero .personal-title .profile-role {
+    font-size: clamp(1.8125rem, 8.25vw, 3rem);
+  }
+}
+
+.ticket .ticket-count {
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.node-bio .card-visual > img {
+  transform: scale(1.12);
+  transform-origin: center 30%;
+}
+
+#cards .card-visual :is(.archive-badge, .visual-label),
+#reader-content .story-figure figcaption {
+  display: none;
+}
+
+.story-copy .chapter-intro section {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--subsection-divider);
+}
+
+.story-copy .chapter-intro section h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+}
+
+.story-copy .chapter-intro section + p {
+  margin-top: 1rem;
+}
+
+#share-simulator #download-cover {
+  width: min(100%, 20rem);
+  justify-self: center;
+  justify-content: center;
+}

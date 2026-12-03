@@ -22,14 +22,22 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Set up Node for the Liang Tongcan album
+      - name: Set up Node for the Vite projects
         uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
-          cache-dependency-path: liang-tongcan/package-lock.json
+          cache-dependency-path: |
+            liang-tongcan/package-lock.json
+            wang-hongbo/package-lock.json
       - name: Build and test the Liang Tongcan album
         working-directory: liang-tongcan
+        run: |
+          npm ci
+          npm run build
+          npm run test:sites
+      - name: Build and test the Wang Hongbo profile
+        working-directory: wang-hongbo
         run: |
           npm ci
           npm run build
@@ -42,14 +50,16 @@ jobs:
             --exclude='/.github/' \
             --exclude='/_site/' \
             --exclude='/liang-tongcan/' \
+            --exclude='/wang-hongbo/' \
             --exclude='/.DS_Store' \
             --exclude='/MVtest/MVtest-1/media/*.mp4' \
             --exclude='/MVtest/MVtest-2/media/*.mp4' \
             --exclude='/MVtest/MVtest-3/media/*.mp4' \
             --exclude='/MVtest/MVtest-4/media/*.mp4' \
             ./ _site/
-          mkdir -p _site/liang-tongcan
+          mkdir -p _site/liang-tongcan _site/wang-hongbo
           rsync -a liang-tongcan/dist/client/ _site/liang-tongcan/
+          rsync -a wang-hongbo/dist/client/ _site/wang-hongbo/
           touch _site/.nojekyll
           du -sh _site
       - name: Upload Pages artifact

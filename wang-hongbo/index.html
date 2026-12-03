@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    /><meta name="description" content="宁德时代首席投资官王红波的个人名片，包含个人简介、早年经历、商业经历、社会活动、个人荣誉与企业介绍。"><title>王红波 · 个人名片</title
+    ><link
+      rel="preload"
+      href="/media/NotoSansSC-subset.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    /><link
+      rel="preload"
+      href="/media/NotoSerifSC-subset.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="./src/styles.css" /><link rel="stylesheet" href="./src/wang-hongbo/profile.css" /> </head
+  ><body
+    class="reader-masthead-large reader-cover-fit-fill reader-chapter-image-natural reader-image-position-center reader-radius-small reader-divider-dashed reader-heading-sans reader-body-comfortable"
+  >
+    <a class="skip" href="#main">跳到内容</a>
+    <header class="masthead masthead-custom"
+      ><button class="brand" data-action="home" aria-label="Mr·Wang，返回封面"
+        >Mr·Wang</button
+      ><div class="issue"
+        ><div>PERSONAL PROFILE</div><span>王红波 · 个人名片</span></div
+      ></header
+    >
+    <main id="main">
+      <section id="board-view">
+        <div class="hero wrap">
+          <div class="hero-copy"
+            ><div class="eyebrow"
+              ><span class="live-dot"></span> WANG HONGBO / 个人名片</div
+            ><h1 class="personal-title"
+              ><span>王红波</span><span class="outline profile-role">宁德时代首席投资官</span></h1
+            ><div class="hero-actions"
+              ><button class="primary" id="start-reading"
+                >阅读个人简介 <span>↗</span></button
+              ></div
+            ><div class="hero-foot"
+              >早年经历 · 商业经历 · 企业介绍</div
+            ></div
+          ><div class="hero-art"
+            ><div class="poster-top"
+              ><span>WANG HONGBO / PORTRAIT</span><span>01 ↗ <span data-chapter-count>06</span></span></div
+            ><img
+              id="hero-image"
+              alt="王红波的半身肖像"
+            /><div class="poster-caption"
+              ><span>WANG<br />HONGBO.</span
+              ><small>PERSONAL PROFILE</small></div
+            ><div class="ticket"
+              ><span>PROFILE</span><strong>01 / <span class="ticket-count" data-chapter-count>06</span></strong
+              ><span>WANG HONGBO</span></div
+            ></div
+          ></div
+        >
+        <div class="stats wrap" id="stats"></div>
+        <section class="whiteboard wrap" aria-label="名片章节"
+          ><div class="path-note"><span id="read-count">0 / 6 已读</span></div
+          ><div id="board-grid" class="board-grid"
+            ><svg id="connections" aria-hidden="true"></svg
+            ><div class="court-mark" aria-hidden="true"></div
+            ><div id="cards" class="cards"></div></div
+        ></section>
+        <section class="cover-teaser wrap"
+          ><div class="cover-object"
+            ><img
+              class="cover-image"
+
+              alt="王红波个人名片封面" /></div
+          ><div class="cover-copy"
+            ><div class="eyebrow">PERSONAL CALLING CARD</div
+            ><h2>收藏这张<br />个人名片。</h2><p>王红波 · 宁德时代首席投资官</p
+            ><button class="primary" data-action="share-demo"
+              >看看这张TimeTag <span>↗</span></button
+            ></div
+          ><span class="teaser-24" data-chapter-count aria-hidden="true">06</span></section
+        >
+        <footer class="footer wrap"
+          ><div
+            ><b>PROFILE<span>●</span></b
+            ><p>Wang Hongbo<br />王红波个人名片</p></div
+          ><div class="footer-right"
+            ><span>早年经历 · 企业介绍</span></div
+          ></footer
+        >
+      </section>
+      <section id="reader-view" class="reader" hidden aria-label="节点阅读"
+        ><div class="reader-top wrap"
+          ><button id="back-board" class="back-button"
+            >← <span>回到白板</span></button
+          ><span id="node-count" class="node-counter"></span></div
+        ><div id="reader-content" class="wrap"></div>
+
+        <div class="node-footer wrap" id="node-extra"></div
+        ><nav class="reader-dock" aria-label="连续阅读导航"
+          ><button id="prev-node"
+            ><span>←</span><span id="prev-label">上一站</span></button
+          ><div class="dock-middle"
+            ><div class="dock-dots" id="dock-dots"></div></div
+          ><button id="next-node"
+            ><span
+              ><small id="next-hint">下一站</small><b id="next-label"></b></span
+            ><span>→</span></button
+          ></nav
+        ></section
+      >
+    </main>
+
+    <dialog id="zoom-dialog" class="zoom-dialog" aria-label="图片预览"
+      ><button class="close-dialog" aria-label="关闭大图">×</button
+      ><div class="zoom-controls" role="toolbar" aria-label="图片缩放"
+        ><button type="button" data-zoom-out aria-label="缩小">−</button
+        ><button type="button" data-zoom-reset aria-label="重设缩放"
+          ><span id="zoom-level">100%</span></button
+        ><button type="button" data-zoom-in aria-label="放大">+</button
+        ><span class="zoom-hint">滚轮 / 双指缩放 · 拖动检视</span></div
+      ><div class="zoom-viewport" id="zoom-viewport"
+        ><img id="zoom-image" alt="" draggable="false" /></div
+      ><p id="zoom-caption"></p
+    ></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript
+      >请使用支持 JavaScript 的浏览器打开此
+      HTML，以浏览节点与播放音乐。</noscript
+    >
+    <aside id="bgm-widget" class="bgm-widget" aria-label="背景音乐" hidden
+      ><audio id="tribute-video" preload="metadata" autoplay loop></audio
+      ><button
+        id="play-pause"
+        class="bgm-toggle"
+        type="button"
+        aria-label="播放背景音乐"
+        aria-pressed="false"
+        ><span class="music-symbol" aria-hidden="true">♫</span
+        ><span id="play-icon" class="music-state" aria-hidden="true">▶</span
+        ><span id="play-label" class="bgm-sr">播放背景音乐</span></button
+      ><p id="music-status" class="bgm-status" role="status"></p
+      ><span id="music-time" hidden></span
+      ><span id="music-duration" hidden></span></aside
+    >
+    <dialog id="share-simulator" aria-label="收藏个人名片">
+      <button id="share-sim-close" class="close-dialog" type="button" aria-label="关闭名片预览">×</button>
+      <div class="share-sim-body">
+        <div class="share-sim-art"><img class="cover-image" alt="王红波个人名片"><small>WANG HONGBO / PROFILE</small></div>
+        <div class="share-sim-copy"><div class="share-sim-eyebrow">PERSONAL PROFILE</div>
+          <h2>王红波</h2><p class="share-sim-description">宁德时代首席投资官</p>
+          <div class="share-sim-actions"><a class="primary" id="download-cover" download="王红波-个人名片.jpg">保存名片图片 ↓</a></div>
+        </div>
+      </div>
+    </dialog>
+    <script type="module" src="./src/wang-hongbo/profile.js"></script>
+  </body>
+</html>
