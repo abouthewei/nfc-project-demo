@@ -1,6 +1,6 @@
 # nfc-project-demo
 
-Independent static projects. Projects are kept in separate directories. The static demos can be opened through their `index.html`. The Liang Tongcan album and Wang Hongbo profile use HTTP previews of their Vite builds.
+Independent static projects. Projects are kept in separate directories. The static demos can be opened through their `index.html`. The Liang Tongcan album, Wang Hongbo profile, and Wang Hongbo family album use HTTP previews of their Vite builds.
 
 ## Projects
 
@@ -19,6 +19,7 @@ Independent static projects. Projects are kept in separate directories. The stat
 - `MVtest/` — Four MV model generation and validation reports with original video assets
 - [`liang-tongcan/`](liang-tongcan/README.md) — 梁桐灿先生的生日家宴, a five-chapter family album with photo zoom and a downloadable TimeTag cover
 - [`wang-hongbo/`](wang-hongbo/README.md) — 王红波个人名片, a six-chapter profile with photo zoom and a downloadable TimeTag card
+- [`family-album/`](family-album/README.md) — 王红波先生家庭纪念册《岁岁相伴·此生天天好风景》，包含五章、背景钢琴曲和可下载的 TimeTag 收藏卡。
 
 ## Live demos
 
@@ -37,6 +38,7 @@ Independent static projects. Projects are kept in separate directories. The stat
 - [MV 模型生成与验证报告](https://abouthewei.github.io/nfc-project-demo/MVtest/)
 - [梁桐灿先生的生日家宴](https://abouthewei.github.io/nfc-project-demo/liang-tongcan/)
 - [王红波个人名片](https://abouthewei.github.io/nfc-project-demo/wang-hongbo/)
+- [岁岁相伴·此生天天好风景](https://abouthewei.github.io/nfc-project-demo/family-album/)
 
 ## Rotary SDK
 
@@ -99,7 +101,7 @@ The existing offline demos support opening their `index.html` directly from disk
 
 The four Vite packages build with `npm run build` into `dist/`. `classicOfflineBuild()` in `rotary-vite-plugin.ts` gives those builds that offline shape: an IIFE bundle emitted as `<script defer>` without `crossorigin`, inlined web fonts (also CORS-mode on `file://`), an inlined data-URI hero mask for Kobe, and a reference to the shared `../../rotary-sdk.js`. Builds use the repository-root SDK and do not emit a local copy.
 
-GitHub Pages builds `liang-tongcan/` and `wang-hongbo/` separately and publishes each `dist/client/` output at its project URL. See the [album README](liang-tongcan/README.md) and [profile README](wang-hongbo/README.md) for build and verification commands.
+GitHub Pages builds `liang-tongcan/`, `wang-hongbo/`, and `family-album/` separately and publishes each `dist/client/` output at its project URL. See the [Liang Tongcan album README](liang-tongcan/README.md), [profile README](wang-hongbo/README.md), and [Wang Hongbo family album README](family-album/README.md) for build and verification commands.
 
 The Alan Tam page loads Bilibili videos only after the visitor taps a poster. Its iframe uses an element-level `strict-origin-when-cross-origin` referrer policy and explicit permissions for autoplay, encrypted media, fullscreen, and picture-in-picture. If a custom domain or CDN is used, redeploy the updated files and purge the cached `index.html` after pushing changes.
 

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    /><title>岁岁相伴·此生天天好风景 · 王红波先生家庭纪念册</title
+    ><link
+      rel="preload"
+      href="/media/NotoSansSC-subset.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <meta name="robots" content="noindex,nofollow" /><link rel="icon" href="data:," /><link rel="stylesheet" href="/src/styles.css" /><link rel="stylesheet" href="/src/family-album/typography.css" /> </head
+  ><body
+    class="reader-masthead-large reader-cover-fit-fill reader-chapter-image-natural reader-image-position-center reader-radius-small reader-divider-dashed reader-heading-sans reader-body-comfortable"
+  >
+    <a class="skip" href="#main">跳到内容</a>
+    <header class="masthead masthead-custom"
+      ><button class="brand" data-action="home" aria-label="回到封面"
+        >FAMILY</button
+      ><div class="issue"
+        ><div>FAMILY ALBUM</div><span>王红波先生家庭纪念册</span></div
+      ></header
+    >
+    <main id="main">
+      <section id="board-view">
+        <div class="hero wrap">
+          <div class="hero-copy"
+            ><div class="eyebrow"
+              ><span class="live-dot"></span> 家庭时光 / 王红波</div
+            ><h1 class="personal-title"
+              ><span>岁岁相伴</span><span class="outline">此生天天好风景</span></h1
+            ><div class="hero-line"
+              ><span class="hero-cn">生日、琴声与远山</span
+              ><span class="hero-date">05<br /><span>—</span><small>章节</small></span></div
+            ><div class="hero-actions"
+              ><button class="primary" id="start-reading"
+                >翻开相册 <span>↗</span></button
+              ></div
+            ><div class="hero-foot"
+              >五个章节 · 十张照片</div
+            ></div
+          ><div class="hero-art"
+            ><div class="poster-top"
+              ><span>FAMILY PHOTO / 01</span><span>01 ↗ 05</span></div
+            ><img
+              id="hero-image"
+              alt="蓝白气球前的三人合影"
+            /><div class="poster-caption"
+              ><span>生日这天，<br />一起合影。</span
+              ><small>FAMILY ALBUM</small></div
+            ><div class="ticket"
+              ><span>FAMILY PHOTO</span><strong>01 / 05</strong
+              ><span>生日合影</span></div
+            ></div
+          ></div
+        >
+        <div class="stats wrap" id="stats"></div>
+        <section class="whiteboard wrap" id="chapters" aria-label="相册目录"
+          ><div class="path-note"><span id="read-count">0 / 5 已读</span></div
+          ><div id="board-grid" class="board-grid"
+            ><svg id="connections" aria-hidden="true"></svg
+            ><div class="court-mark" aria-hidden="true"></div
+            ><div id="cards" class="cards"></div></div
+        ></section>
+        <section class="cover-teaser wrap"
+          ><div class="cover-object"
+            ><img
+              class="cover-image"
+              alt="蓝白气球前的三人合影" /></div
+          ><div class="cover-copy"
+            ><div class="eyebrow">FAMILY PHOTO</div
+            ><h2>生日快乐，<br />天天开心。</h2><p>保存或分享本章封面。</p
+            ><button class="primary" data-action="share-demo"
+              >看看这张TimeTag <span>↗</span></button
+            ></div
+          ><span class="teaser-24" aria-hidden="true">05</span></section
+        >
+        <footer class="footer wrap"
+          ><div
+            ><b>ECHO<span>●</span></b
+            ><p>岁岁相伴</p></div
+          ><div class="footer-right"
+            ><span>王红波先生家庭纪念册</span></div
+          ></footer
+        >
+      </section>
+      <section id="reader-view" class="reader" hidden aria-label="章节阅读"
+        ><div class="reader-top wrap"
+          ><button id="back-board" class="back-button"
+            >← <span>回到目录</span></button
+          ><span id="node-count" class="node-counter"></span></div
+        ><div id="reader-content" class="wrap"></div>
+
+        <div class="node-footer wrap" id="node-extra"></div
+        ><nav class="reader-dock" aria-label="连续阅读导航"
+          ><button id="prev-node"
+            ><span>←</span><span id="prev-label">上一章</span></button
+          ><div class="dock-middle"
+            ><div class="dock-dots" id="dock-dots"></div></div
+          ><button id="next-node"
+            ><span
+              ><small id="next-hint">下一章</small><b id="next-label"></b></span
+            ><span>→</span></button
+          ></nav
+        ></section
+      >
+    </main>
+
+    <dialog id="zoom-dialog" class="zoom-dialog" aria-label="图片预览"
+      ><button class="close-dialog" aria-label="关闭大图">×</button
+      ><div class="zoom-controls" role="toolbar" aria-label="图片缩放"
+        ><button type="button" data-zoom-out aria-label="缩小">−</button
+        ><button type="button" data-zoom-reset aria-label="重设缩放"
+          ><span id="zoom-level">100%</span></button
+        ><button type="button" data-zoom-in aria-label="放大">+</button
+        ><span class="zoom-hint">滚轮 / 双指缩放 · 拖动查看</span></div
+      ><div class="zoom-viewport" id="zoom-viewport"
+        ><img id="zoom-image" alt="" draggable="false" /></div
+      ><p id="zoom-caption"></p
+    ></dialog>
+    <dialog id="share-simulator" aria-label="TimeTag 收藏卡">
+      <button type="button" id="share-sim-close" aria-label="关闭收藏卡">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+      </button>
+      <div id="share-sim-content">
+        <div class="share-sim-body">
+          <div class="share-sim-art">
+            <img class="cover-image" alt="蓝白气球前的三人合影">
+            <small>FAMILY PHOTO / 01</small>
+          </div>
+          <div class="share-sim-copy">
+            <div class="share-sim-eyebrow">FAMILY ALBUM</div>
+            <h2>岁岁相伴</h2>
+            <p class="share-sim-description">生日这天，一起合影。</p>
+            <dl class="share-sim-meta">
+              <dt>相册</dt><dd>王红波先生家庭纪念册</dd>
+              <dt>章节</dt><dd>生日合影</dd>
+            </dl>
+            <div class="share-sim-actions">
+              <a class="primary" id="download-cover" download="生日合影-TimeTag.jpg">保存封面 ↓</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <aside id="bgm-widget" class="bgm-widget" aria-label="背景音乐">
+      <audio id="background-music" preload="none" loop></audio>
+      <button type="button" id="play-pause" class="bgm-toggle" aria-label="播放背景音乐" title="播放背景音乐">
+        <span class="music-symbol" aria-hidden="true">♫</span>
+        <span id="play-icon" class="music-state" aria-hidden="true">▶</span>
+      </button>
+      <p id="music-status" class="bgm-status" role="status"></p>
+    </aside>
+    <noscript>请使用支持 JavaScript 的浏览器查看相册。</noscript>
+    <script type="module" src="/src/family-album/main.js"></script>
+  </body>
+</html>

@@ -30,6 +30,7 @@ jobs:
           cache-dependency-path: |
             liang-tongcan/package-lock.json
             wang-hongbo/package-lock.json
+            family-album/package-lock.json
       - name: Build and test the Liang Tongcan album
         working-directory: liang-tongcan
         run: |
@@ -38,6 +39,12 @@ jobs:
           npm run test:sites
       - name: Build and test the Wang Hongbo profile
         working-directory: wang-hongbo
+        run: |
+          npm ci
+          npm run build
+          npm run test:sites
+      - name: Build and test the Wang Hongbo family album
+        working-directory: family-album
         run: |
           npm ci
           npm run build
@@ -51,15 +58,17 @@ jobs:
             --exclude='/_site/' \
             --exclude='/liang-tongcan/' \
             --exclude='/wang-hongbo/' \
+            --exclude='/family-album/' \
             --exclude='/.DS_Store' \
             --exclude='/MVtest/MVtest-1/media/*.mp4' \
             --exclude='/MVtest/MVtest-2/media/*.mp4' \
             --exclude='/MVtest/MVtest-3/media/*.mp4' \
             --exclude='/MVtest/MVtest-4/media/*.mp4' \
             ./ _site/
-          mkdir -p _site/liang-tongcan _site/wang-hongbo
+          mkdir -p _site/liang-tongcan _site/wang-hongbo _site/family-album
           rsync -a liang-tongcan/dist/client/ _site/liang-tongcan/
           rsync -a wang-hongbo/dist/client/ _site/wang-hongbo/
+          rsync -a family-album/dist/client/ _site/family-album/
           touch _site/.nojekyll
           du -sh _site
       - name: Upload Pages artifact

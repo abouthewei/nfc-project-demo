@@ -1,0 +1,141 @@
+/* Extend the reference font subsets with the album’s Simplified Chinese glyphs. */
+@font-face {
+  font-family: "NodeSans";
+  src: url("/media/NotoSansSC-family-album.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+300A, U+300B, U+4E24, U+4E45, U+4E48, U+4E4E, U+4E66, U+4E94, U+4E9B,
+    U+4EC0, U+4ECB, U+4EFB, U+5012, U+50A8, U+5148, U+51A0, U+51D1, U+51E0,
+    U+51F3, U+526F, U+52BF, U+52DF, U+5341, U+534A, U+5360, U+5374, U+539F,
+    U+53BB, U+53C8, U+53E6, U+53EA, U+5411, U+5634, U+56F4, U+5733, U+5750,
+    U+575B, U+5782, U+57AB, U+58EB, U+5916, U+591F, U+5929, U+594F, U+5973,
+    U+5976, U+5979, U+597D, U+59FF, U+5B69, U+5B81, U+5B98, U+5BA1, U+5BF9,
+    U+5BFF, U+5C45, U+5C71, U+5C81, U+5CE6, U+5CF0, U+5E08, U+5E2D, U+5E3D,
+    U+5EAD, U+5F2F, U+5F39, U+5F3A, U+5F55, U+5F88, U+613F, U+6162, U+6218,
+    U+6295, U+62A5, U+62AC, U+62C5, U+62CD, U+62DB, U+62E2, U+6328, U+634F,
+    U+638C, U+6446, U+644A, U+65C1, U+65E9, U+6620, U+6696, U+66FE, U+671B,
+    U+671D, U+677E, U+6795, U+6797, U+6811, U+6837, U+684C, U+6905, U+695A,
+    U+6A90, U+6B6A, U+6BD4, U+6BD5, U+6C11, U+6C14, U+6C34, U+6C60, U+6C7D,
+    U+6CB9, U+6CE2, U+6CE8, U+6D3E, U+6D45, U+6DE1, U+6E05, U+6E56, U+6EE1,
+    U+6EF4, U+6F14, U+706F, U+70DB, U+731C, U+738B, U+7434, U+751C, U+7565,
+    U+7687, U+76EE, U+771F, U+773C, U+775B, U+7855, U+795E, U+79C1, U+79D8,
+    U+7B11, U+7BA1, U+7CD5, U+7D27, U+7EA2, U+7EB8, U+7ECD, U+7EF5, U+7EFF,
+    U+7F72, U+7FFB, U+8036, U+805A, U+8096, U+80A1, U+8111, U+811A, U+8138,
+    U+8170, U+81C2, U+81F3, U+821E, U+82B1, U+82F1, U+8349, U+843D, U+8463,
+    U+84DD, U+86CB, U+8868, U+888B, U+88AB, U+88D9, U+8981, U+8BB2, U+8BBA,
+    U+8C01, U+8D22, U+8DDF, U+8EBA, U+8F66, U+8FDC, U+906E, U+90A3, U+91CE,
+    U+94A2, U+94F6, U+94FA, U+952E, U+955C, U+95F9, U+9645, U+9732, U+9769,
+    U+97F5, U+987A, U+9910, U+9A7B, U+9AD8, U+9B3C;
+}
+
+body {
+  --album-sans: NodeSans, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --album-heading-weight: 650;
+  --album-label-weight: 500;
+  --album-action-weight: 600;
+  font-family: var(--album-sans);
+  font-weight: 400;
+}
+
+.hero .personal-title {
+  font-weight: 750;
+}
+
+.hero .personal-title > .outline {
+  font-size: 0.85em;
+  letter-spacing: 0.015em;
+  -webkit-text-stroke-width: 0.04em;
+}
+
+.hero-cn,
+.card-copy h3,
+.cover-copy h2,
+.share-sim-copy h2,
+body.reader-heading-sans .story-copy h3 {
+  font-family: var(--album-sans);
+  font-weight: var(--album-heading-weight);
+  letter-spacing: 0;
+}
+
+.card-copy h3 {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+}
+
+.story-copy h3 {
+  font-size: 1.1875rem;
+}
+
+.poster-caption > span,
+.hero-date > small {
+  font-family: var(--album-sans);
+  font-weight: var(--album-action-weight);
+}
+
+.poster-caption > span {
+  font-size: 0.9em;
+  line-height: 1.05;
+}
+
+.hero-date > small {
+  font-size: 0.7em;
+}
+
+.issue,
+.issue span,
+.hero-foot,
+.stat span,
+.path-note,
+.card-top,
+.card-bottom,
+.footer p,
+.footer-right,
+.share-sim-meta {
+  font-size: 0.75rem;
+  font-weight: var(--album-label-weight);
+  letter-spacing: 0.025em;
+}
+
+.eyebrow,
+.cover-teaser .cover-copy .eyebrow,
+.poster-top,
+.poster-caption small,
+.ticket span,
+.share-sim-eyebrow,
+.share-sim-art small {
+  font-size: 0.625rem;
+  font-weight: var(--album-label-weight);
+}
+
+.primary,
+.hero-actions .primary,
+.cover-teaser .cover-copy .primary,
+.reader-top .back-button,
+#prev-label,
+#next-label {
+  font-size: 0.8125rem;
+  font-weight: var(--album-action-weight);
+}
+
+.cover-teaser .cover-copy .primary {
+  gap: 0.625rem;
+  font-size: 0.75rem;
+}
+
+#next-hint,
+#reader-content .story-image-button::after {
+  font-size: 0.6875rem;
+  font-weight: var(--album-label-weight);
+}
+
+.cover-teaser .cover-copy p,
+.share-sim-description {
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+body.reader-body-comfortable .story-copy .body-copy p {
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.85;
+}
