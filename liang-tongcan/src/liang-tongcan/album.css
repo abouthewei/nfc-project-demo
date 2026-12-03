@@ -1,0 +1,45 @@
+/* Supplement the shared typefaces with characters used in this album. */
+@font-face {
+  font-family: "NodeSans";
+  src: url("./fonts/NotoSansSC-album.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+201C, U+201D, U+4E24, U+4E39, U+4E4B, U+4E9B, U+4EAE, U+4EB2, U+4ECA, U+4EFB, U+4F5B, U+4FA7, U+5019, U+5065, U+5148, U+519B, U+51C6, U+51D1, U+5200, U+5207, U+529F, U+52CB, U+5320, U+534F, U+5353, U+53E4, U+53EA, U+53F6, U+5411, U+5566, U+56F4, U+5750, U+5929, U+597D, U+5B8F, U+5BB4, U+5BF9, U+5BFF, U+5C45, U+5C71, U+5C81, U+5E45, U+5EAD, U+5EB7, U+60A8, U+613F, U+6167, U+624D, U+6276, U+62AC, U+62CD, U+62FF, U+6328, U+6367, U+6446, U+64A4, U+65C1, U+65E9, U+6635, U+66FE, U+671B, U+671D, U+6735, U+6846, U+684C, U+6850, U+6881, U+690D, U+6CA1, U+6E7E, U+707F, U+70DB, U+7261, U+732E, U+74F7, U+751C, U+77E5, U+77F3, U+7816, U+78B3, U+795D, U+7A33, U+7A7F, U+7B11, U+7B51, U+7C3F, U+7CD5, U+7D2B, U+7ED9, U+7EF5, U+7EFF, U+7FFB, U+805A, U+80A9, U+8138, U+82B1, U+8363, U+83DC, U+83E9, U+8463, U+86CB, U+8721, U+8774, U+8776, U+8863, U+886C, U+8981, U+8A89, U+8BC4, U+8D21, U+8D8A, U+8DDF, U+9010, U+9022, U+9053, U+90A3, U+94F8, U+9547, U+955C, U+95E8, U+95F9, U+9664, U+9676, U+96BE, U+9732, U+9910, U+FF01;
+}
+
+@font-face {
+  font-family: "NodeSerif";
+  src: url("./fonts/NotoSerifSC-album.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+201C, U+201D, U+4E24, U+4E39, U+4E4B, U+4E9B, U+4EAE, U+4EB2, U+4ECA, U+4EFB, U+4F5B, U+4FA7, U+5019, U+5065, U+5148, U+519B, U+51C6, U+51D1, U+5200, U+5207, U+529F, U+52CB, U+5320, U+534F, U+5353, U+53E4, U+53EA, U+53F6, U+5411, U+5566, U+56F4, U+5750, U+5929, U+597D, U+5B8F, U+5BB4, U+5BF9, U+5BFF, U+5C45, U+5C71, U+5C81, U+5E45, U+5EAD, U+5EB7, U+60A8, U+613F, U+6167, U+624D, U+6276, U+62AC, U+62CD, U+62FF, U+6328, U+6367, U+6446, U+64A4, U+65C1, U+65E9, U+6635, U+66FE, U+671B, U+671D, U+6735, U+6846, U+684C, U+6850, U+6881, U+690D, U+6CA1, U+6E7E, U+707F, U+70DB, U+7261, U+732E, U+74F7, U+751C, U+77E5, U+77F3, U+7816, U+78B3, U+795D, U+7A33, U+7A7F, U+7B11, U+7B51, U+7C3F, U+7CD5, U+7D2B, U+7ED9, U+7EF5, U+7EFF, U+7FFB, U+805A, U+80A9, U+8138, U+82B1, U+8363, U+83DC, U+83E9, U+8463, U+86CB, U+8721, U+8774, U+8776, U+8863, U+886C, U+8981, U+8A89, U+8BC4, U+8D21, U+8D8A, U+8DDF, U+9010, U+9022, U+9053, U+90A3, U+94F8, U+9547, U+955C, U+95E8, U+95F9, U+9664, U+9676, U+96BE, U+9732, U+9910, U+FF01;
+}
+
+/* Keep the reference layout. Frame these portrait photographs at face height. */
+.card-visual img { object-position: center 28%; }
+
+.hero-date { font-family: Sport, NodeSans, sans-serif; }
+
+/* Keep both faces and the painting in the landscape cover crop. */
+body.reader-image-position-center #hero-image { object-position: center 32% !important; }
+
+.share-sim-actions a[download] { justify-content: center; }
+
+.masthead .brand { padding-inline-end: .25em; white-space: nowrap; }
+
+.masthead .brand-dot {
+  position: absolute;
+  inset-block-start: .045em;
+  inset-inline-end: 0;
+  width: .22em;
+  height: .22em;
+  margin: 0;
+  background: currentColor;
+}
+
+#reader-content .chapter-intro p + p {
+  padding-top: 0;
+  border-top: 0;
+}

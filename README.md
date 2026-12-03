@@ -1,6 +1,6 @@
 # nfc-project-demo
 
-Independent static projects. Each project can be opened locally through its `index.html`; the demos share the root-level keyboard navigation SDK.
+Independent static projects. Projects are kept in separate directories. The static demos can be opened through their `index.html`. The Liang Tongcan album uses an HTTP preview of its Vite build.
 
 ## Projects
 
@@ -17,6 +17,7 @@ Independent static projects. Each project can be opened locally through its `ind
 - `Nanfeng-Kiln-H5/` — Bilingual, responsive, ten-chapter visitor H5 with illustrated kiln storytelling and interactive exploration
 - `visitor-experience/` — Standalone Nanfeng Ancient Kiln visitor H5 with a phone-local photo travelogue builder that saves source material in browser storage and generates a shareable long JPG on-device
 - `MVtest/` — Four MV model generation and validation reports with original video assets
+- [`liang-tongcan/`](liang-tongcan/README.md) — 梁桐灿先生的生日家宴, a five-chapter family album with photo zoom and a downloadable TimeTag cover
 
 ## Live demos
 
@@ -33,6 +34,7 @@ Independent static projects. Each project can be opened locally through its `ind
 - [Nanfeng Kiln H5 · Bilingual Visitor Guide](https://abouthewei.github.io/nfc-project-demo/Nanfeng-Kiln-H5/)
 - [Nanfeng visitor experience](https://abouthewei.github.io/nfc-project-demo/visitor-experience/)
 - [MV 模型生成与验证报告](https://abouthewei.github.io/nfc-project-demo/MVtest/)
+- [梁桐灿先生的生日家宴](https://abouthewei.github.io/nfc-project-demo/liang-tongcan/)
 
 ## Rotary SDK
 
@@ -72,7 +74,7 @@ Loading the SDK exposes these global functions for the device to call in the pag
 | `onClockwiseRoll()` | ArrowRight |
 | `onCounterClockwiseRoll()` | ArrowLeft |
 
-`onPlayBtnRelease()`, `onOKBtnRelease()` and `onBackBtnRelease()` are callable no-ops: releasing a button does not trigger another action. There is no long-press action. All demos except `visitor-experience/` reference the device-compatible SDK at the repository root; projects do not contain SDK copies.
+`onPlayBtnRelease()`, `onOKBtnRelease()` and `onBackBtnRelease()` are callable no-ops: releasing a button does not trigger another action. There is no long-press action. The family album in `liang-tongcan/` has its own chapter controls. The other demos, except `visitor-experience/`, reference the device-compatible SDK at the repository root; projects do not contain SDK copies.
 
 Back restores only SDK-recorded in-page locations; it never calls `history.back()` or exits the page when the stack is empty. DOM `BrowserBack`, `GoBack`, `Back` and Alt+Left events are consumed on both press and release. `onBackBtnPressed()` and `onBackBtnRelease()` return `true` to indicate that the native host should consume the event. An Android host must not also call `WebView.goBack()` or execute its default Back action after invoking these callbacks; JavaScript cannot cancel navigation performed directly by the native container.
 
@@ -91,9 +93,11 @@ Scroll-reveal blocks start at `opacity: .001` rather than `0`, and navigation li
 
 Deploy the shared root `rotary-sdk.js` with the project directories and preserve their relative paths. Normal entries reference `../rotary-sdk.js`; nested Yaoge and `dist/` entries reference `../../rotary-sdk.js`. Projects no longer carry SDK copies, so deploying a project without providing the shared SDK at its referenced path disables keyboard and device navigation. `visitor-experience/` does not use this SDK.
 
-Every demo must also work when its `index.html` is opened directly from disk. Load built bundles as classic deferred scripts (no `type="module"`, no `crossorigin`) so browsers do not apply CORS to them, let each page detect its own variant from the URL path instead of calling `history.replaceState` (which throws for `file://` documents), and avoid `mask-image`/`-webkit-mask-image` URLs that point at local files — browsers fetch mask images in CORS mode, so inline a data-URI mask instead when a mask is required.
+The existing offline demos support opening their `index.html` directly from disk. Load built bundles as classic deferred scripts (no `type="module"`, no `crossorigin`) so browsers do not apply CORS to them, let each page detect its own variant from the URL path instead of calling `history.replaceState` (which throws for `file://` documents), and avoid `mask-image`/`-webkit-mask-image` URLs that point at local files — browsers fetch mask images in CORS mode, so inline a data-URI mask instead when a mask is required.
 
 The four Vite packages build with `npm run build` into `dist/`. `classicOfflineBuild()` in `rotary-vite-plugin.ts` gives those builds that offline shape: an IIFE bundle emitted as `<script defer>` without `crossorigin`, inlined web fonts (also CORS-mode on `file://`), an inlined data-URI hero mask for Kobe, and a reference to the shared `../../rotary-sdk.js`. Builds use the repository-root SDK and do not emit a local copy.
+
+GitHub Pages builds `liang-tongcan/` separately and publishes its `dist/client/` output at the project URL. See the [album README](liang-tongcan/README.md) for build and verification commands.
 
 The Alan Tam page loads Bilibili videos only after the visitor taps a poster. Its iframe uses an element-level `strict-origin-when-cross-origin` referrer policy and explicit permissions for autoplay, encrypted media, fullscreen, and picture-in-picture. If a custom domain or CDN is used, redeploy the updated files and purge the cached `index.html` after pushing changes.
 

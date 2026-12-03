@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    /><title>梁桐灿先生的生日家宴 · 家庭纪念册</title
+    ><link
+      rel="preload"
+      href="/media/NotoSansSC-subset.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    /><link
+      rel="preload"
+      href="/media/NotoSerifSC-subset.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="./src/styles.css" /><link rel="stylesheet" href="./src/liang-tongcan/album.css" /> </head
+  ><body
+    class="reader-masthead-large reader-cover-fit-fill reader-chapter-image-natural reader-image-position-center reader-radius-small reader-divider-dashed reader-heading-sans reader-body-comfortable"
+  >
+    <a class="skip" href="#main">跳到内容</a>
+    <header class="masthead masthead-custom"
+      ><button class="brand" data-action="home" aria-label="回到白板"
+        >ECHO<span class="brand-dot" aria-hidden="true"></span></button
+      ><div class="issue"
+        ><div>FAMILY ALBUM</div><span>梁桐灿先生 · 生日纪念册</span></div
+      ></header
+    >
+    <main id="main">
+      <section id="board-view">
+        <div class="hero wrap">
+          <div class="hero-copy"
+            ><div class="eyebrow"
+              ><span class="live-dot"></span> FAMILY / 家庭相册</div
+            ><h1 class="personal-title"
+              ><span>梁桐灿先生的</span><span class="outline">生日家宴</span></h1
+            ><div class="hero-line"
+              ><span class="hero-cn">祝您生日快乐，福慧绵长</span
+              ><span class="hero-date">05<br /><span>—</span>章节</span></div
+            ><div class="hero-actions"
+              ><button class="primary" id="start-reading"
+                >翻开纪念册 <span>↗</span></button
+              ></div
+            ><div class="hero-foot"
+              >5 个章节 · 6 张家宴留影</div
+            ></div
+          ><div class="hero-art"
+            ><div class="poster-top"
+              ><span>FAMILY / BIRTHDAY</span><span>01 ↗ 05</span></div
+            ><img
+              id="hero-image" src="./src/liang-tongcan/media/framed.webp"
+              alt="梁桐灿先生与家人一起捧着牡丹画合影"
+            /><div class="poster-caption"
+              ><span>HAPPY<br />BIRTHDAY.</span
+              ><small>梁桐灿 · 生日家宴</small></div
+            ><div class="ticket"
+              ><span>KEEP THIS</span><strong>01 / 05</strong
+              ><span>IN YOUR STORY</span></div
+            ></div
+          ></div
+        >
+        <div class="stats wrap" id="stats"></div>
+        <section class="whiteboard wrap" aria-label="纪念册章节"
+          ><div class="path-note"><span id="read-count">0 / 5 已读</span></div
+          ><div id="board-grid" class="board-grid"
+            ><svg id="connections" aria-hidden="true"></svg
+            ><div class="court-mark" aria-hidden="true"></div
+            ><div id="cards" class="cards"></div></div
+        ></section>
+        <section class="cover-teaser wrap"
+          ><div class="cover-object"
+            ><img
+              class="cover-image"
+              src="./src/liang-tongcan/media/timetag-cover.webp"
+              alt="梁桐灿先生与家人一起捧着牡丹画合影" /></div
+          ><div class="cover-copy"
+            ><div class="eyebrow">FAMILY PORTRAIT</div
+            ><h2>生日这天，<br />一起留个影。</h2><p>保存或分享本章封面。</p
+            ><button class="primary" data-action="share-demo"
+              >看看这张TimeTag <span>↗</span></button
+            ></div
+          ><span class="teaser-24" aria-hidden="true">05</span></section
+        >
+        <footer class="footer wrap"
+          ><div
+            ><b>ECHO<span>●</span></b
+            ><p>Happy Birthday.<br />梁桐灿先生的生日家宴</p></div
+          ><div class="footer-right"
+            ><span>家庭纪念册</span></div
+          ></footer
+        >
+      </section>
+      <section id="reader-view" class="reader" hidden aria-label="节点阅读"
+        ><div class="reader-top wrap"
+          ><button id="back-board" class="back-button"
+            >← <span>回到白板</span></button
+          ><span id="node-count" class="node-counter"></span></div
+        ><div id="reader-content" class="wrap"></div>
+
+        <div class="node-footer wrap" id="node-extra"></div
+        ><nav class="reader-dock" aria-label="连续阅读导航"
+          ><button id="prev-node"
+            ><span>←</span><span id="prev-label">上一站</span></button
+          ><div class="dock-middle"
+            ><div class="dock-dots" id="dock-dots"></div></div
+          ><button id="next-node"
+            ><span
+              ><small id="next-hint">下一站</small><b id="next-label"></b></span
+            ><span>→</span></button
+          ></nav
+        ></section
+      >
+    </main>
+
+    <dialog id="zoom-dialog" class="zoom-dialog" aria-label="图片预览"
+      ><button class="close-dialog" aria-label="关闭大图">×</button
+      ><div class="zoom-controls" role="toolbar" aria-label="图片缩放"
+        ><button type="button" data-zoom-out aria-label="缩小">−</button
+        ><button type="button" data-zoom-reset aria-label="重设缩放"
+          ><span id="zoom-level">100%</span></button
+        ><button type="button" data-zoom-in aria-label="放大">+</button
+        ><span class="zoom-hint">滚轮 / 双指缩放 · 拖动检视</span></div
+      ><div class="zoom-viewport" id="zoom-viewport"
+        ><img id="zoom-image" alt="" draggable="false" /></div
+      ><p id="zoom-caption"></p
+    ></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript
+      >请使用支持 JavaScript 的浏览器打开此
+      HTML，以浏览节点与播放音乐。</noscript
+    >
+    <aside id="bgm-widget" class="bgm-widget" aria-label="背景音乐" hidden
+      ><audio id="tribute-video" src="/media/tungart7-yesterday-204606.mp3" preload="metadata" autoplay loop></audio
+      ><button
+        id="play-pause"
+        class="bgm-toggle"
+        type="button"
+        aria-label="播放背景音乐"
+        aria-pressed="false"
+        ><span class="music-symbol" aria-hidden="true">♫</span
+        ><span id="play-icon" class="music-state" aria-hidden="true">▶</span
+        ><span id="play-label" class="bgm-sr">播放背景音乐</span></button
+      ><p id="music-status" class="bgm-status" role="status"></p
+      ><span id="music-time" hidden></span
+      ><span id="music-duration" hidden></span></aside
+    ><dialog id="share-simulator" aria-label="分享故事"
+      ><button type="button" id="share-sim-close" aria-label="关闭分享"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" /></svg></button
+      ><div id="share-sim-content"><div class="share-sim-body">
+  <div class="share-sim-art"><img src="./src/liang-tongcan/media/timetag-cover.webp" alt="梁桐灿先生与家人一起捧着牡丹画合影"><small>FAMILY ALBUM / BIRTHDAY</small></div>
+  <div class="share-sim-copy"><div class="share-sim-eyebrow">FAMILY / BIRTHDAY PORTRAIT</div>
+    <h2>梁桐灿先生的生日家宴</h2>
+    <dl class="share-sim-meta"><dt>照片</dt><dd>与牡丹画合影</dd></dl>
+    <div class="share-sim-actions"><a class="primary" href="./src/liang-tongcan/media/timetag-cover.webp" download="梁桐灿先生的生日家宴-与牡丹画合影.webp">保存封面 ↓</a><button class="secondary" id="share-cover" hidden>分享封面 ↗</button></div><p id="share-status" class="share-sim-status" role="status"></p>
+  </div></div></div></dialog
+    ><script type="module" src="./src/liang-tongcan/album.js"></script> </body
+></html>
