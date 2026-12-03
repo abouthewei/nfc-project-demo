@@ -22,17 +22,15 @@
   object-fit: cover !important;
 }
 
+.hero-copy {
+  container-type: inline-size;
+}
+
 .hero .personal-title .profile-role {
-  font-size: clamp(1.75rem, 4.8vw, 3.75rem);
+  font-size: min(4.125rem, 10.9cqi, 0.9em);
   line-height: 1.25;
   margin-top: 0.2em;
   -webkit-text-stroke-width: 1.4px;
-}
-
-@media (max-width: 580px) {
-  .hero .personal-title .profile-role {
-    font-size: clamp(1.8125rem, 8.25vw, 3rem);
-  }
 }
 
 .ticket .ticket-count {
