@@ -22,3 +22,9 @@ npm run test:sites
 ```
 
 静态入口位于 `dist/client/index.html`，通过 HTTP 访问。GitHub Pages 工作流将 `dist/client/` 发布到 `/nfc-project-demo/liang-tongcan/`。纪念册有自己的翻页控件。
+
+## 字体
+
+页面自托管 Noto Sans SC、Noto Serif SC 两套简体中文 WOFF2 子集。ECHO 字标和章号沿用 Anton。构建会检查新增中文文案和歌词是否都在子集中，开源许可证见 [字体许可](public/media/liang-font-licenses.txt)。
+
+如需补字，准备官方可变字体 `NotoSansSC.ttf` 和 `NotoSerifSC.ttf`，在安装 `fonttools[woff]` 后运行 `python3 scripts/subset-liang-fonts.py <字体目录> index.html`。

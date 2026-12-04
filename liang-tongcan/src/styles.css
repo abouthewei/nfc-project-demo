@@ -4650,20 +4650,6 @@ body.reader-divider-none .story-copy .chapter-media + .chapter-media {
   }
 }
 
-@font-face {
-  font-family: "NodeSans";
-  src: url("/media/NotoSansSC-subset.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "NodeSerif";
-  src: url("/media/NotoSerifSC-subset.woff2") format("woff2");
-  font-weight: 200 900;
-  font-style: normal;
-  font-display: swap;
-}
 :root {
   --paper: #f5f6f7;
   --white: #ffffff;
