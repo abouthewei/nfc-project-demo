@@ -5,7 +5,7 @@ import peonies from './media/peonies.webp';
 import framed from './media/framed.webp';
 import cake from './media/cake.webp';
 import host from './media/birthday-host.webp';
-import timetagCover from './media/timetag-cover.webp';
+import timetagCover from './media/timetag-cover.jpg';
 
 const paintingDetail = {
   data: peonies, alt: '画里的粉紫牡丹、两只蝴蝶与写给桐灿先生的题款',
@@ -140,7 +140,7 @@ async function openCover() {
   try {
     const response = await fetch(timetagCover);
     if (!response.ok) return;
-    const image = new File([await response.blob()], saveCover.download, { type: 'image/webp' });
+    const image = new File([await response.blob()], saveCover.download, { type: 'image/jpeg' });
     const shareData = { files: [image], title: '梁桐灿先生的生日家宴' };
     if (!navigator.canShare(shareData)) return;
     shareCover.hidden = false;
