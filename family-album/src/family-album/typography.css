@@ -117,6 +117,11 @@ body.reader-heading-sans .story-copy h3 {
   font-weight: var(--album-action-weight);
 }
 
+#download-cover {
+  justify-content: center;
+  text-align: center;
+}
+
 .cover-teaser .cover-copy .primary {
   gap: 0.625rem;
   font-size: 0.75rem;
