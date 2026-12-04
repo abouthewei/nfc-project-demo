@@ -37,16 +37,6 @@ const chapters = [
       ["meadow", "草地里的人枕着双手，远处山峦连绵"],
     ],
   },
-  {
-    id: "profile", title: "王红波", cover: "portrait",
-    photos: [["portrait", "王红波的正式肖像"]],
-    body: [
-      "王红波，1969 年出生，中国香港永久性居民，现任宁德时代首席投资官。他在南开大学获会计学学士学位，后获中山大学硕士学位，持有英国特许公认会计师（ACCA）及中国注册会计师（CICPA）资格。",
-      "他早年任职于国家审计署驻太原特派办，曾任 TCL 集团董事会秘书、TCL 创投董事总经理，以及平安财智和招银国际资本首席投资官，也曾担任宁德时代和韵达控股董事。",
-      "他曾主导投资宁德时代和韵达股份，并参与滴滴、美团的战略投资。2020 至 2022 年，他连续三年入选清科中国私募股权投资家十强。2025 年，他在新开湖论坛年度峰会上发表《从能源转型到第三次能源革命》主题演讲。",
-    ],
-    company: "宁德时代新能源科技股份有限公司成立于 2011 年，主要研发和生产动力电池与储能电池，为电动汽车和储能电站提供电池系统。",
-  },
 ];
 
 const $ = selector => document.querySelector(selector);
@@ -65,18 +55,17 @@ let current = 0;
 $("#hero-image").src = photo(coverId);
 $$(".cover-image").forEach(img => { img.src = cardImage; });
 $("#download-cover").href = cardImage;
-$("#stats").innerHTML = [[chapters.length, "相册章节"], [Object.keys(photos).length - 1, "家庭照片"], [1, "个人名片"], [1, "收藏卡"]]
+$("#stats").innerHTML = [[chapters.length, "相册章节"], [Object.keys(photos).length, "家庭照片"], [1, "收藏卡"]]
   .map(([value, label]) => `<div class="stat"><strong>${value}</strong><span>${label}</span></div>`).join("");
 
 function renderBoard() {
   $("#cards").innerHTML = chapters.map((chapter, index) => {
-    const label = chapter.company ? "个人名片" : "家庭相册";
     return `<button class="node-card${visited.has(chapter.id) ? " is-read" : ""}" data-node="${chapter.id}" aria-label="第 ${index + 1} 章，${chapter.title}">
       <span class="node-index">${pad(index + 1)}</span>
-      <div class="card-top"><span>${label}</span></div>
+      <div class="card-top"><span>家庭相册</span></div>
       <div class="card-visual"><img src="${photo(chapter.cover)}" alt="" loading="lazy"></div>
       <div class="card-copy"><h3>${chapter.title}</h3>
-        <div class="card-bottom"><span>${chapter.company ? "查看名片" : "打开这一章"}</span><b aria-hidden="true">↗</b></div>
+        <div class="card-bottom"><span>打开这一章</span><b aria-hidden="true">↗</b></div>
       </div>
     </button>`;
   }).join("");
@@ -124,7 +113,6 @@ function render() {
     ${photoFigure(cover, "story-figure")}
     <div class="story-copy">
       <div class="body-copy">${paragraphs}</div>
-      ${chapter.company ? `<div class="body-copy"><h3>宁德时代</h3><p>${chapter.company}</p></div>` : ""}
       ${chapter.photos.slice(1).map(([image]) => photoFigure(image, "chapter-photo")).join("")}
     </div>
   </article>`;

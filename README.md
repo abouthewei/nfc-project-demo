@@ -19,7 +19,7 @@ Independent static projects. Projects are kept in separate directories. The stat
 - `MVtest/` — Four MV model generation and validation reports with original video assets
 - [`liang-tongcan/`](liang-tongcan/README.md) — 梁桐灿先生的生日家宴, a five-chapter family album with photo zoom and a downloadable TimeTag cover
 - [`wang-hongbo/`](wang-hongbo/README.md) — 王红波个人名片, a six-chapter profile with photo zoom and a downloadable TimeTag card
-- [`family-album/`](family-album/README.md) — 王红波先生家庭纪念册《岁岁相伴·此生天天好风景》，包含五章、背景钢琴曲和可下载的 TimeTag 收藏卡。
+- [`family-album/`](family-album/README.md) — 王红波先生家庭纪念册《岁岁相伴·此生天天好风景》，包含四章、背景钢琴曲和可下载的 TimeTag 收藏卡。
 
 ## Live demos
 
